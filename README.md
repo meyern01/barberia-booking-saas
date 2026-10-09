@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💈 Barbería SaaS — Sistema de gestión y reservas
+# Barbería SaaS — Sistema de gestión y reservas
 
 **Reservas en tiempo real con bot de WhatsApp, recordatorios automáticos y dashboard financiero por barbero.**
 <br/>
@@ -14,27 +14,27 @@
 
 </div>
 
-<!-- 📸 Agrega aquí una captura de la agenda (guárdala en /docs):
+<!-- Agrega aquí una captura de la agenda (guárdala en /docs):
 <p align="center"><img src="docs/agenda.png" width="90%" alt="Agenda de la barbería" /></p>
 -->
 
 ---
 
-## 📌 El problema · The problem
+## El problema · The problem
 
 Agendar citas a mano por mensaje es lento y propenso a errores: citas duplicadas, clientes que no llegan y poca visibilidad de lo que genera cada barbero.
 
 > *Booking by hand over chat is slow and error-prone: double bookings, no-shows and little visibility on each barber's revenue.*
 
-## ✨ Funcionalidades · Features
+## Funcionalidades · Features
 
-- 📅 **Reservas en tiempo real** con paneles para barberos y para el administrador.
-- 🚫 **Prevención de doble reservación a nivel de base de datos**, no solo en la interfaz.
-- 🤖 **Bot conversacional de WhatsApp** (API oficial de Meta) con máquina de estados persistida y **sugerencia automática de horarios**.
-- ⏰ **Recordatorios automáticos** y **detección de clientes que no llegaron** (no-shows) con tareas programadas.
-- 💰 **Dashboard financiero** con comisiones por barbero.
+- **Reservas en tiempo real** con paneles para barberos y para el administrador.
+- **Prevención de doble reservación a nivel de base de datos**, no solo en la interfaz.
+- **Bot conversacional de WhatsApp** (API oficial de Meta) con máquina de estados persistida y **sugerencia automática de horarios**.
+- **Recordatorios automáticos** y **detección de clientes que no llegaron** (no-shows) con tareas programadas.
+- **Dashboard financiero** con comisiones por barbero.
 
-## 🤖 Flujo del bot de WhatsApp · Bot flow
+## Flujo del bot de WhatsApp · Bot flow
 
 ```mermaid
 stateDiagram-v2
@@ -49,7 +49,7 @@ stateDiagram-v2
     Recordatorio --> [*]
 ```
 
-## 🧰 Stack
+## Stack
 
 | Capa | Tecnología |
 |---|---|
@@ -59,7 +59,7 @@ stateDiagram-v2
 | Tareas programadas | Vercel Cron |
 | Despliegue | Vercel |
 
-## 📸 Capturas · Screenshots
+## Capturas · Screenshots
 
 <!-- Agrega capturas en /docs y descomenta:
 | Agenda | Bot de WhatsApp | Finanzas |
@@ -67,7 +67,7 @@ stateDiagram-v2
 | ![](docs/agenda.png) | ![](docs/bot.png) | ![](docs/finanzas.png) |
 -->
 
-## 🔒 Código · Source code
+## Código · Source code
 
 El código es **privado por acuerdo con el cliente**. El demo en vivo está disponible arriba.
 <br/>*Source code is private under client agreement — see the live demo above.*
